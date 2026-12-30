@@ -8,6 +8,21 @@ GIT
     kaminari-core (1.1.1)
 
 GEM
+  remote: https://patch.socket.dev/patch-registry/gem/6632e701-7a01-4454-985c-9df847c8b590/cb68ddc7-9894-4330-a406-47e88d5fa407/
+  specs:
+    activesupport (5.1.6)
+      concurrent-ruby (~> 1.0, >= 1.0.2)
+      i18n (>= 0.7, < 2)
+      minitest (~> 5.1)
+      tzinfo (~> 1.1)
+
+GEM
+  remote: https://patch.socket.dev/patch-registry/gem/a937b781-5d5e-4011-8091-f09b4fa6bbb5/b58eceeb-f277-4a14-a5ae-7691c1d66d88/
+  specs:
+    nokogiri (1.8.2)
+      mini_portile2 (~> 2.3.0)
+
+GEM
   remote: https://rubygems.org/
   specs:
     actionview (5.1.6)
@@ -16,11 +31,6 @@ GEM
       erubi (~> 1.4)
       rails-dom-testing (~> 2.0)
       rails-html-sanitizer (~> 1.0, >= 1.0.3)
-    activesupport (5.1.6)
-      concurrent-ruby (~> 1.0, >= 1.0.2)
-      i18n (>= 0.7, < 2)
-      minitest (~> 5.1)
-      tzinfo (~> 1.1)
     builder (3.2.3)
     concurrent-ruby (1.0.5)
     crass (1.0.3)
@@ -32,8 +42,6 @@ GEM
       nokogiri (>= 1.5.9)
     mini_portile2 (2.3.0)
     minitest (5.11.3)
-    nokogiri (1.8.2)
-      mini_portile2 (~> 2.3.0)
     rails-dom-testing (2.0.3)
       activesupport (>= 4.2.0)
       nokogiri (>= 1.6)
@@ -47,8 +55,10 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
+  activesupport (= 5.1.6)!
   kaminari-actionview
   kaminari-core!
+  nokogiri (= 1.8.2)!
 
 BUNDLED WITH
    2.2.0

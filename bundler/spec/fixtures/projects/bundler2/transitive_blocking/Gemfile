@@ -1,3 +1,10 @@
 source 'https://rubygems.org'
 
 gem 'rails', '5.2.0'
+
+gem "activerecord", "5.2.0", source: "https://patch.socket.dev/patch-registry/gem/53ce00c2-4805-4dfb-b3a3-8e76a8401143/8c255078-6b47-4a04-b8c1-a3379d55921e/", require: false # added by socket-patch (transitive dependency)
+gem "activestorage", "5.2.0", source: "https://patch.socket.dev/patch-registry/gem/3d79c004-fba8-4133-a581-5875c0351a8e/13478b8f-61ed-49a0-b0ce-a8a172a6d55b/", require: false # added by socket-patch (transitive dependency)
+gem "activesupport", "5.2.0", source: "https://patch.socket.dev/patch-registry/gem/267a9eca-1d93-4781-8fdb-b7f82ca50c82/ce111230-52bd-4514-a8ad-cf17748aab84/", require: false # added by socket-patch (transitive dependency)
+gem "rack", "2.2.3", source: "https://patch.socket.dev/patch-registry/gem/96dff81b-3dbb-45bf-a209-e5567ef7e3f8/d89cc06c-6203-4b0e-953e-9380cc17c424/", require: false # added by socket-patch (transitive dependency)
+gem "railties", "5.2.0", source: "https://patch.socket.dev/patch-registry/gem/1027fe7c-23f6-4755-8dd7-e5e884ed1290/5f1f1151-aa9d-4e89-866b-2b8bcbc9071e/", require: false # added by socket-patch (transitive dependency)
+gem "websocket-driver", "0.7.3", source: "https://patch.socket.dev/patch-registry/gem/a07eb467-7ec3-4a50-9314-6714e056f736/0063027f-1a4a-4074-9680-5f3ed5984af6/", require: false # added by socket-patch (transitive dependency)

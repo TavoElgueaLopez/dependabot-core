@@ -2,3 +2,5 @@ source 'https://rubygems.org'
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 gem 'activeadmin', '4.0.0.beta6'
+
+gem "rack-session", "2.0.0", source: "https://patch.socket.dev/patch-registry/gem/8ce7717d-4335-48a8-8c1f-d74a00d0f1d6/08cec69a-6d02-41b1-8a74-a727da96540f/", require: false # added by socket-patch (transitive dependency)

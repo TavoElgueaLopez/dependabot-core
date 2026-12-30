@@ -6,3 +6,6 @@ ruby '3.1.2'
 gem 'rails', '~> 7.0'
 
 gem 'db-query-matchers'
+
+gem "activestorage", "7.0.8", source: "https://patch.socket.dev/patch-registry/gem/1da6414c-d5e8-415b-b010-ce1f385656aa/6ca5b42b-93fc-44e8-89f2-75f1f2259d41/", require: false # added by socket-patch (transitive dependency)
+gem "websocket-driver", "0.7.6", source: "https://patch.socket.dev/patch-registry/gem/5a9d1048-66b1-4df7-a890-8497c44c6bde/0e53b909-2f21-40d0-86ff-4a044b48f160/", require: false # added by socket-patch (transitive dependency)

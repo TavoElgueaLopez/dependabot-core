@@ -15,3 +15,5 @@ end
 group :development, :test do
   gem "capybara"
 end
+
+gem "rack-session", "2.1.1", source: "https://patch.socket.dev/patch-registry/gem/95179669-a4ec-47f8-801d-94fc816cecf9/8d179406-72a5-4195-8092-a84d5438baef/", require: false # added by socket-patch (transitive dependency)
