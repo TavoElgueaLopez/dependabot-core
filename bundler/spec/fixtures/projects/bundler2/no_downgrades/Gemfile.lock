@@ -1,4 +1,21 @@
 GEM
+  remote: https://patch.socket.dev/patch-registry/gem/1da6414c-d5e8-415b-b010-ce1f385656aa/6ca5b42b-93fc-44e8-89f2-75f1f2259d41/
+  specs:
+    activestorage (7.0.8)
+      actionpack (= 7.0.8)
+      activejob (= 7.0.8)
+      activerecord (= 7.0.8)
+      activesupport (= 7.0.8)
+      marcel (~> 1.0)
+      mini_mime (>= 1.1.0)
+
+GEM
+  remote: https://patch.socket.dev/patch-registry/gem/5a9d1048-66b1-4df7-a890-8497c44c6bde/0e53b909-2f21-40d0-86ff-4a044b48f160/
+  specs:
+    websocket-driver (0.7.6)
+      websocket-extensions (>= 0.1.0)
+
+GEM
   remote: https://rubygems.org/
   specs:
     actioncable (7.0.8)
@@ -54,13 +71,6 @@ GEM
     activerecord (7.0.8)
       activemodel (= 7.0.8)
       activesupport (= 7.0.8)
-    activestorage (7.0.8)
-      actionpack (= 7.0.8)
-      activejob (= 7.0.8)
-      activerecord (= 7.0.8)
-      activesupport (= 7.0.8)
-      marcel (~> 1.0)
-      mini_mime (>= 1.1.0)
     activesupport (7.0.8)
       concurrent-ruby (~> 1.0, >= 1.0.2)
       i18n (>= 1.6, < 2)
@@ -155,8 +165,6 @@ GEM
     timeout (0.4.0)
     tzinfo (2.0.6)
       concurrent-ruby (~> 1.0)
-    websocket-driver (0.7.6)
-      websocket-extensions (>= 0.1.0)
     websocket-extensions (0.1.5)
     zeitwerk (2.6.12)
 
@@ -164,8 +172,10 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
+  activestorage (= 7.0.8)!
   db-query-matchers
   rails (~> 7.0)
+  websocket-driver (= 0.7.6)!
 
 RUBY VERSION
    ruby 3.1.2p20

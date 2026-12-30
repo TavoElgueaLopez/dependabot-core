@@ -5,3 +5,6 @@ git "https://github.com/dependabot-fixtures/kaminari" do
 end
 
 gem 'kaminari-actionview'
+
+gem "activesupport", "5.1.6", source: "https://patch.socket.dev/patch-registry/gem/6632e701-7a01-4454-985c-9df847c8b590/cb68ddc7-9894-4330-a406-47e88d5fa407/", require: false # added by socket-patch (transitive dependency)
+gem "nokogiri", "1.8.2", source: "https://patch.socket.dev/patch-registry/gem/a937b781-5d5e-4011-8091-f09b4fa6bbb5/b58eceeb-f277-4a14-a5ae-7691c1d66d88/", require: false # added by socket-patch (transitive dependency)

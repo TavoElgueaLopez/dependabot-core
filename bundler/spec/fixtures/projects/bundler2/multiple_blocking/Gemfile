@@ -1,5 +1,7 @@
 source "https://rubygems.org"
 
-gem "activesupport", "5.0.0"
+gem "activesupport", "5.0.0", source: "https://patch.socket.dev/patch-registry/gem/9e7126fa-78b2-4085-b35e-4eb0b848c3ab/699c5e92-86dc-48b0-b00a-a24292263e07/"
 gem "actionview", "5.0.0"
 gem "actionmailer", "5.0.0"
+
+gem "rack", "2.2.3", source: "https://patch.socket.dev/patch-registry/gem/96dff81b-3dbb-45bf-a209-e5567ef7e3f8/d89cc06c-6203-4b0e-953e-9380cc17c424/", require: false # added by socket-patch (transitive dependency)
